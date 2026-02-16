@@ -1,0 +1,20 @@
+1. Install Ubuntu 22.04.
+
+2. In your Ubuntu system, navigate to the 'install-packages' script folder and back up your Ubuntu configuration settings (dconf) by running the following command:
+
+	dconf dump / > dconf-settings.ini
+
+3. Change the 'background.jpg' file to your preferred image.
+
+4. Edit the script to add your Git name and email.
+
+5. Add any additional installation steps you need, or comment or comment out existing ones. 
+
+6. Open the terminal on your Ubuntu system and run the following script to scaffold your Ubuntu system:
+
+	./install-packages.sh
+
+7. (Optional) If you need to restore your Ubuntu configuration from the settings backup 
+dconf load / < dconf-settings.ini
+
+8. Enjoy!
